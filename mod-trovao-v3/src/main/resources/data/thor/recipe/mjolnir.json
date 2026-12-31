@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["III", "INI", " S "],
+  "key": { "I": "minecraft:iron_block", "N": "minecraft:nether_star", "S": "minecraft:stick" },
+  "result": { "id": "thor:mjolnir" }
+}
